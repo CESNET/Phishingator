@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "require": {
-    "phpmailer/phpmailer": "^7.2",
+    "phpmailer/phpmailer": "^7.3",
     "endroid/qr-code": "^6.1"
   }
 }
