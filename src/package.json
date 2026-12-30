@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "bootstrap": "4.6.2",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "chartjs-plugin-datalabels": "2.2.0",
     "feather-icons": "4.29.2",
     "jquery": "3.8.0",
